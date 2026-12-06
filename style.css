@@ -601,9 +601,9 @@ a{
 }
 
 .album-img:hover {
-    transform: scale(1.05);
+    transform: scale(1.08);
+    filter: brightness(1.1);
 }
-
 
 /* Animated Music Equalizer */
 
